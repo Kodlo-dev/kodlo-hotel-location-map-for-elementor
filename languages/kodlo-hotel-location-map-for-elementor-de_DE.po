@@ -1,0 +1,774 @@
+msgid ""
+msgstr "Project-Id-Version: Kodlo Hotel Location Map for Elementor 1.0.11\nLanguage: de_DE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Domain: kodlo-hotel-location-map-for-elementor\n"
+
+msgid "12 min walk"
+msgstr "12 Min. zu Fuß"
+
+msgid "5 min walk"
+msgstr "5 Min. zu Fuß"
+
+msgid "8 min walk"
+msgstr "8 Min. zu Fuß"
+
+msgid "A museum with exhibitions about the city."
+msgstr "Ein Museum mit Ausstellungen zur Stadt."
+
+msgid "API keys for the map services used by the Kodlo Hotel Location Map widget. Keys are added to map tile requests and are therefore visible in the browser."
+msgstr "API-Schlüssel für die Kartendienste, die das Widget Hotel Location Map verwendet. Die Schlüssel werden an Anfragen für Kartenkacheln angehängt und sind daher im Browser sichtbar."
+
+msgid "Accent"
+msgstr "Akzentfarbe"
+
+msgid "Accent tint"
+msgstr "Akzenttönung"
+
+msgid "Accessible label override"
+msgstr "Alternative barrierefreie Beschriftung"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Active item background"
+msgstr "Hintergrund des aktiven Eintrags"
+
+msgid "Active underline"
+msgstr "Aktive Unterstreichung"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "After interaction"
+msgstr "Nach Interaktion"
+
+msgid "Alignment"
+msgstr "Ausrichtung"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "All filter label"
+msgstr "Beschriftung des Filters „Alle“"
+
+msgid "Always"
+msgstr "Immer"
+
+msgid "An open green space with walking paths."
+msgstr "Eine Grünfläche mit Spazierwegen."
+
+msgid "Attribution HTML"
+msgstr "Attribution-HTML"
+
+msgid "Auto"
+msgstr "Automatisch"
+
+msgid "Available placeholders: {hotel_lat}, {hotel_lng}, {poi_lat}, {poi_lng}, {travel_mode}."
+msgstr "Verfügbare Platzhalter: {hotel_lat}, {hotel_lng}, {poi_lat}, {poi_lng}, {travel_mode}."
+
+msgid "Background color"
+msgstr "Hintergrundfarbe"
+
+msgid "Base map"
+msgstr "Basiskarte"
+
+msgid "Behaviour"
+msgstr "Verhalten"
+
+msgid "Border color"
+msgstr "Rahmenfarbe"
+
+msgid "Border radius"
+msgstr "Eckenradius"
+
+msgid "Border style"
+msgstr "Rahmenstil"
+
+msgid "Border width"
+msgstr "Rahmenbreite"
+
+msgid "Bottom"
+msgstr "Unten"
+
+msgid "Bottom left"
+msgstr "Unten links"
+
+msgid "Bottom right"
+msgstr "Unten rechts"
+
+msgid "Breakout direction"
+msgstr "Richtung des Überstands"
+
+msgid "Button spacing"
+msgstr "Schaltflächenabstand"
+
+msgid "CARTO Basemaps API key"
+msgstr "API-Schlüssel für CARTO Basemaps"
+
+msgid "CARTO Light"
+msgstr "CARTO Light"
+
+msgid "Categories"
+msgstr "Kategorien"
+
+msgid "Category ID"
+msgstr "Kategorie-ID"
+
+msgid "Category buttons"
+msgstr "Kategorieschaltflächen"
+
+msgid "Category items"
+msgstr "Kategorieeinträge"
+
+msgid "Category label"
+msgstr "Kategoriebeschriftung"
+
+msgid "Center"
+msgstr "Zentrum"
+
+msgid "Center view label"
+msgstr "Beschriftung der Zentrumsansicht"
+
+msgid "Center view max zoom"
+msgstr "Maximaler Zoom der Zentrumsansicht"
+
+msgid "Central Gardens"
+msgstr "Stadtgarten"
+
+msgid "Central Station"
+msgstr "Hauptbahnhof"
+
+msgid "Choose one side or two adjacent sides. The parent Elementor container must allow visible overflow."
+msgstr "Wählen Sie eine Seite oder zwei benachbarte Seiten. Der übergeordnete Elementor-Container muss sichtbaren Überlauf zulassen."
+
+msgid "Circle"
+msgstr "Kreis"
+
+msgid "City Museum"
+msgstr "Stadtmuseum"
+
+msgid "Colors"
+msgstr "Farben"
+
+msgid "Connections to local and regional transport."
+msgstr "Anschluss an den Nah- und Regionalverkehr."
+
+msgid "Contain"
+msgstr "Einpassen"
+
+msgid "Content padding"
+msgstr "Innenabstand des Inhalts"
+
+msgid "Cover"
+msgstr "Ausfüllen"
+
+msgid "Culture"
+msgstr "Kultur"
+
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+msgid "Custom marker text"
+msgstr "Benutzerdefinierter Markertext"
+
+msgid "Custom route URL"
+msgstr "Benutzerdefinierte Routen-URL"
+
+msgid "Custom route URL template"
+msgstr "Vorlage für benutzerdefinierte Routen-URL"
+
+msgid "Custom tile provider"
+msgstr "Benutzerdefinierter Kachelanbieter"
+
+msgid "Dark/contrast accent"
+msgstr "Dunkle Kontrastfarbe"
+
+msgid "Dashed"
+msgstr "Gestrichelt"
+
+msgid "Default category ID"
+msgstr "Standardkategorie-ID"
+
+msgid "Default view"
+msgstr "Standardansicht"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Diamond"
+msgstr "Raute"
+
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+msgid "Distance note"
+msgstr "Entfernungshinweis"
+
+msgid "Distances from {hotel} are approximate."
+msgstr "Alle Entfernungen ab {hotel} sind gerundet."
+
+msgid "Dotted"
+msgstr "Gepunktet"
+
+msgid "Double"
+msgstr "Doppelt"
+
+msgid "Enable reduced-motion handling"
+msgstr "Reduzierte Bewegung berücksichtigen"
+
+msgid "Enter an ID from the Categories section."
+msgstr "Geben Sie eine ID aus dem Abschnitt „Kategorien“ ein."
+
+msgid "Example Hotel"
+msgstr "Beispielhotel"
+
+msgid "Export JSON"
+msgstr "JSON exportieren"
+
+msgid "Export the current widget content and styles, including unsaved changes. Import replaces the settings included in the file."
+msgstr "Exportieren Sie aktuelle Widget-Inhalte und Stile einschließlich ungespeicherter Änderungen. Der Import ersetzt die in der Datei enthaltenen Einstellungen."
+
+msgid "Fill color"
+msgstr "Füllfarbe"
+
+msgid "Filter group accessible label"
+msgstr "Barrierefreie Beschriftung der Filtergruppe"
+
+msgid "Filter locations"
+msgstr "Orte filtern"
+
+msgid "Fit bounds padding"
+msgstr "Innenabstand der Kartengrenzen"
+
+msgid "Focus color"
+msgstr "Fokusfarbe"
+
+msgid "Food and drink"
+msgstr "Essen und Trinken"
+
+msgid "Full hotel name"
+msgstr "Vollständiger Hotelname"
+
+msgid "Gap"
+msgstr "Abstand"
+
+msgid "Google Maps"
+msgstr "Google Maps"
+
+msgid "Hairline/border"
+msgstr "Haarlinie/Rahmen"
+
+msgid "Header padding"
+msgstr "Innenabstand der Kopfzeile"
+
+msgid "Heading HTML tag"
+msgstr "HTML-Tag der Überschrift"
+
+msgid "Hide"
+msgstr "Ausblenden"
+
+msgid "Horizontal breakout amount"
+msgstr "Horizontaler Überstand"
+
+msgid "Hotel"
+msgstr "Hotel"
+
+msgid "Hotel header alignment"
+msgstr "Ausrichtung des Hotelkopfs"
+
+msgid "Hotel heading"
+msgstr "Hotelüberschrift"
+
+msgid "Hotel marker"
+msgstr "Hotelmarker"
+
+msgid "Hover"
+msgstr "Beim Darüberfahren"
+
+msgid "Icon button size"
+msgstr "Größe der Symbolschaltfläche"
+
+msgid "Icon size"
+msgstr "Symbolgröße"
+
+msgid "Image fit"
+msgstr "Bildanpassung"
+
+msgid "Image position"
+msgstr "Bildposition"
+
+msgid "Images, dynamic content and global styles remain references to the source site. Check them when importing on another site."
+msgstr "Bilder, dynamische Inhalte und globale Stile bleiben Verweise auf die ursprüngliche Website. Prüfen Sie diese beim Import auf einer anderen Website."
+
+msgid "Import / Export"
+msgstr "Import / Export"
+
+msgid "Import JSON"
+msgstr "JSON importieren"
+
+msgid "Include in center view"
+msgstr "In Zentrumsansicht aufnehmen"
+
+msgid "Interactive map"
+msgstr "Interaktive Karte"
+
+msgid "Invalid or incompatible settings file. Use a JSON export from this widget and matching Elementor controls."
+msgstr "Ungültige oder inkompatible Einstellungsdatei. Verwenden Sie einen JSON-Export dieses Widgets und passende Elementor-Steuerelemente."
+
+msgid "JavaScript unavailable text"
+msgstr "Text bei nicht verfügbarem JavaScript"
+
+msgid "Keep side by side"
+msgstr "Nebeneinander beibehalten"
+
+msgid "Keyboard navigation"
+msgstr "Tastaturnavigation"
+
+msgid "Kodlo"
+msgstr "Kodlo"
+
+msgid "Kodlo Hotel Location Map"
+msgstr "Hotel-Lagekarte"
+
+msgid "Kodlo Hotel Location Map for Elementor requires the free Elementor plugin to be installed and active."
+msgstr "Kodlo Hotel Location Map for Elementor benötigt das installierte und aktivierte kostenlose Elementor-Plugin."
+
+msgid "Kodlo Hotel Location Map: map services"
+msgstr "Hotel Location Map: Kartendienste"
+
+msgid "Label background color"
+msgstr "Hintergrundfarbe der Beschriftung"
+
+msgid "Label text color"
+msgstr "Textfarbe der Beschriftung"
+
+msgid "Labels and messages"
+msgstr "Beschriftungen und Meldungen"
+
+msgid "Latitude"
+msgstr "Breitengrad"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Lazy initialization"
+msgstr "Verzögerte Initialisierung"
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Link color"
+msgstr "Linkfarbe"
+
+msgid "Link hover color"
+msgstr "Linkfarbe bei Hover"
+
+msgid "Link typography"
+msgstr "Link-Typografie"
+
+msgid "Load map"
+msgstr "Karte laden"
+
+msgid "Load map button"
+msgstr "Schaltfläche „Karte laden“"
+
+msgid "Loading map…"
+msgstr "Karte wird geladen…"
+
+msgid "Loading the map connects to the map provider. The provider may receive your IP address and the address of this page."
+msgstr "Beim Laden der Karte wird eine Verbindung zu den Servern des Kartenanbieters hergestellt. Dabei können Ihre IP-Adresse und die Adresse dieser Seite übertragen werden."
+
+msgid "Location item padding"
+msgstr "Innenabstand des Ortes"
+
+msgid "Location number color"
+msgstr "Farbe der Standortnummer"
+
+msgid "Locations"
+msgstr "Orte"
+
+msgid "Longitude"
+msgstr "Längengrad"
+
+msgid "Map accessible label"
+msgstr "Barrierefreie Kartenbeschriftung"
+
+msgid "Map breakout"
+msgstr "Kartenüberstand"
+
+msgid "Map dragging"
+msgstr "Karte verschieben"
+
+msgid "Map height"
+msgstr "Kartenhöhe"
+
+msgid "Map loading text"
+msgstr "Text beim Laden der Karte"
+
+msgid "Map of the hotel and nearby places"
+msgstr "Karte mit dem Hotel und Orten in der Umgebung"
+
+msgid "Map placeholder image"
+msgstr "Kartenplatzhalterbild"
+
+msgid "Map popup"
+msgstr "Karten-Popup"
+
+msgid "Map provider"
+msgstr "Kartenanbieter"
+
+msgid "Map top right with icons"
+msgstr "Karte oben rechts mit Symbolen"
+
+msgid "Map unavailable text"
+msgstr "Text bei nicht verfügbarer Karte"
+
+msgid "Map view"
+msgstr "Kartenausschnitt"
+
+msgid "Map/list ratio"
+msgstr "Verhältnis Karte/Liste"
+
+msgid "Marker label"
+msgstr "Markerbeschriftung"
+
+msgid "Marker size"
+msgstr "Markergröße"
+
+msgid "Marker text color"
+msgstr "Textfarbe der Marker"
+
+msgid "Maximum zoom"
+msgstr "Maximaler Zoom"
+
+msgid "Meta color"
+msgstr "Metafarbe"
+
+msgid "Meta typography"
+msgstr "Meta-Typografie"
+
+msgid "Minimum height"
+msgstr "Mindesthöhe"
+
+msgid "Minimum width"
+msgstr "Mindestbreite"
+
+msgid "Minimum zoom"
+msgstr "Minimaler Zoom"
+
+msgid "Mobile breakpoint behavior"
+msgstr "Verhalten am mobilen Breakpoint"
+
+msgid "Mobile list height"
+msgstr "Höhe der mobilen Liste"
+
+msgid "Muted text"
+msgstr "Zurückhaltender Text"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "None"
+msgstr "Keine"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Open route"
+msgstr "Route öffnen"
+
+msgid "Open route label"
+msgstr "Beschriftung „Route öffnen“"
+
+msgid "OpenStreetMap"
+msgstr "OpenStreetMap"
+
+msgid "OpenStreetMap Standard"
+msgstr "OpenStreetMap Standard"
+
+msgid "Outer background"
+msgstr "Äußerer Hintergrund"
+
+msgid "Overlay opacity"
+msgstr "Deckkraft der Überlagerung"
+
+msgid "POI description"
+msgstr "POI-Beschreibung"
+
+msgid "POI meta"
+msgstr "POI-Metadaten"
+
+msgid "POI title"
+msgstr "POI-Titel"
+
+msgid "Padding"
+msgstr "Innenabstand"
+
+msgid "Parks"
+msgstr "Parks"
+
+msgid "Placeholder blur"
+msgstr "Unschärfe des Platzhalters"
+
+msgid "Points of interest"
+msgstr "Sehenswürdigkeiten"
+
+msgid "Primary distance/time"
+msgstr "Primäre Entfernung/Zeit"
+
+msgid "Privacy"
+msgstr "Datenschutz"
+
+msgid "Privacy description"
+msgstr "Datenschutzbeschreibung"
+
+msgid "Privacy mode"
+msgstr "Datenschutzmodus"
+
+msgid "Privacy placeholder"
+msgstr "Datenschutz-Kartenplatzhalter"
+
+msgid "Privacy placeholder background"
+msgstr "Hintergrund des Datenschutzplatzhalters"
+
+msgid "Privacy policy"
+msgstr "Datenschutzerklärung"
+
+msgid "Privacy policy URL"
+msgstr "URL der Datenschutzerklärung"
+
+msgid "Privacy policy link label"
+msgstr "Beschriftung des Datenschutzlinks"
+
+msgid "Privacy title"
+msgstr "Datenschutztitel"
+
+msgid "Remember choice for browser session"
+msgstr "Auswahl für Browsersitzung merken"
+
+msgid "Report a map issue"
+msgstr "Kartenproblem melden"
+
+msgid "Report a map issue URL"
+msgstr "URL zum Melden eines Kartenproblems"
+
+msgid "Report a map issue label"
+msgstr "Beschriftung „Kartenproblem melden“"
+
+msgid "Results updated live-region text"
+msgstr "Live-Region-Text für aktualisierte Ergebnisse"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Rounded square"
+msgstr "Abgerundetes Quadrat"
+
+msgid "Route provider"
+msgstr "Routenanbieter"
+
+msgid "Scroll wheel zoom"
+msgstr "Zoom mit Mausrad"
+
+msgid "Scrollbar radius"
+msgstr "Scrollleistenradius"
+
+msgid "Scrollbar size"
+msgstr "Scrollleistengröße"
+
+msgid "Secondary distance/time"
+msgstr "Sekundäre Entfernung/Zeit"
+
+msgid "Secondary text"
+msgstr "Sekundärtext"
+
+msgid "Settings exported."
+msgstr "Einstellungen exportiert."
+
+msgid "Settings file (.json, up to 2 MB)"
+msgstr "Einstellungsdatei (.json, bis zu 2 MB)"
+
+msgid "Settings imported. Use Update or Publish to save. You can undo this in Elementor History."
+msgstr "Einstellungen importiert. Zum Speichern Aktualisieren oder Veröffentlichen wählen. Der Import kann im Elementor-Verlauf rückgängig gemacht werden."
+
+msgid "Shape"
+msgstr "Form"
+
+msgid "Short hotel name"
+msgstr "Kurzer Hotelname"
+
+msgid "Show"
+msgstr "Anzeigen"
+
+msgid "Show address"
+msgstr "Adresse anzeigen"
+
+msgid "Show descriptions"
+msgstr "Beschreibungen anzeigen"
+
+msgid "Show hotel header"
+msgstr "Hotelkopf anzeigen"
+
+msgid "Show note"
+msgstr "Hinweis anzeigen"
+
+msgid "Show route link"
+msgstr "Routenlink anzeigen"
+
+msgid "Show route links in map popups"
+msgstr "Routenlinks in Karten-Popups anzeigen"
+
+msgid "Show view controls"
+msgstr "Ansichtssteuerung anzeigen"
+
+msgid "Sidebar scrollbar"
+msgstr "Scrollleiste der Seitenleiste"
+
+msgid "Sidebar width"
+msgstr "Breite der Seitenleiste"
+
+msgid "Skip map link label"
+msgstr "Beschriftung des Links zum Überspringen der Karte"
+
+msgid "Skip to the list of locations"
+msgstr "Karte überspringen und Orte anzeigen"
+
+msgid "Solid"
+msgstr "Durchgezogen"
+
+msgid "Square"
+msgstr "Quadrat"
+
+msgid "Stack map and list"
+msgstr "Karte und Liste untereinander"
+
+msgid "Surface background"
+msgstr "Flächenhintergrund"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text color"
+msgstr "Textfarbe"
+
+msgid "Text decoration"
+msgstr "Textdekoration"
+
+msgid "The CARTO API key is managed in %1$sElementor → Settings → Integrations%2$s."
+msgstr "Der CARTO-API-Schlüssel wird unter %1$sElementor → Einstellungen → Integrationen%2$s verwaltet."
+
+msgid "The interactive map needs JavaScript. All locations are listed below."
+msgstr "Die interaktiven Kartensteuerelemente benötigen JavaScript. Alle Orte sind unten aufgeführt."
+
+msgid "The map is unavailable. You can still use the list of locations."
+msgstr "Die Karte ist derzeit nicht verfügbar. Die Ortsliste bleibt verfügbar."
+
+msgid "The operation could not be completed. Check the widget settings before trying again."
+msgstr "Der Vorgang konnte nicht abgeschlossen werden. Prüfen Sie die Widget-Einstellungen vor einem erneuten Versuch."
+
+msgid "The settings file exceeds the 2 MB limit."
+msgstr "Die Einstellungsdatei überschreitet die Grenze von 2 MB."
+
+msgid "Thumb color"
+msgstr "Farbe des Scrollbalkens"
+
+msgid "Thumb hover color"
+msgstr "Farbe des Scrollbalkens bei Hover"
+
+msgid "Thumb spacing"
+msgstr "Abstand des Scrollbalkens"
+
+msgid "Tile URL"
+msgstr "Kachel-URL"
+
+msgid "Tile brightness"
+msgstr "Kartenhelligkeit"
+
+msgid "Tile grayscale"
+msgstr "Karten-Graustufen"
+
+msgid "Tile saturation"
+msgstr "Kartensättigung"
+
+msgid "Title color"
+msgstr "Titelfarbe"
+
+msgid "Title typography"
+msgstr "Titel-Typografie"
+
+msgid "Toolbar padding"
+msgstr "Innenabstand der Werkzeugleiste"
+
+msgid "Toolbar with labels"
+msgstr "Werkzeugleiste mit Beschriftungen"
+
+msgid "Top"
+msgstr "Oben"
+
+msgid "Top left"
+msgstr "Oben links"
+
+msgid "Top right"
+msgstr "Oben rechts"
+
+msgid "Track color"
+msgstr "Farbe der Laufleiste"
+
+msgid "Transit"
+msgstr "Öffentlicher Verkehr"
+
+msgid "Transport"
+msgstr "Verkehr"
+
+msgid "Travel mode"
+msgstr "Verkehrsmittel"
+
+msgid "Typography"
+msgstr "Typografie"
+
+msgid "Underline"
+msgstr "Unterstrichen"
+
+msgid "Use a locally hosted image to avoid third-party requests before consent."
+msgstr "Verwenden Sie ein lokal gehostetes Bild, um Drittanbieteranfragen vor der Einwilligung zu vermeiden."
+
+msgid "Use the same ID in each matching location."
+msgstr "Verwenden Sie dieselbe ID bei jedem zugehörigen Ort."
+
+msgid "Use “all” or an ID from the Categories section."
+msgstr "Verwenden Sie „all“ oder eine ID aus dem Abschnitt „Kategorien“."
+
+msgid "Used for the CARTO Light base map and for custom tile URLs on basemaps.cartocdn.com. Without a key, CARTO shows an \"API key required\" watermark on raster tiles. %1$sRequest an API key%2$s."
+msgstr "Wird für die Basiskarte CARTO Light und für eigene Kachel-URLs auf basemaps.cartocdn.com verwendet. Ohne Schlüssel zeigt CARTO auf Rasterkacheln das Wasserzeichen „API key required“. %1$sAPI-Schlüssel anfordern%2$s."
+
+msgid "Vertical breakout amount"
+msgstr "Vertikaler Überstand"
+
+msgid "View buttons"
+msgstr "Ansichtsschaltflächen"
+
+msgid "View controls position"
+msgstr "Position der Ansichtssteuerung"
+
+msgid "View group accessible label"
+msgstr "Barrierefreie Beschriftung der Ansichtsgruppe"
+
+msgid "Walking"
+msgstr "Zu Fuß"
+
+msgid "Whole city"
+msgstr "Ganze Stadt"
+
+msgid "Whole city max zoom"
+msgstr "Maximaler Zoom der Gesamtstadtansicht"
+
+msgid "Whole city view label"
+msgstr "Beschriftung der Gesamtstadtansicht"
+
+msgid "Widget height"
+msgstr "Widget-Höhe"
+
+msgid "Zoom control"
+msgstr "Zoom-Steuerung"
+
+msgid "{count} locations shown."
+msgstr "{count} Orte angezeigt."
+

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wpml-config>
+	<elementor-widgets>
+		<widget name="hlme_hotel_location_map">
+			<fields>
+				<field type="Hotel: Full name" editor_type="LINE">hotel_full_name</field>
+				<field type="Hotel: Short name" editor_type="LINE">hotel_short_name</field>
+				<field type="Hotel: Marker label" editor_type="LINE">hotel_marker_label</field>
+				<field type="Hotel: Address" editor_type="LINE">hotel_address</field>
+				<field type="Category 1: Label" editor_type="LINE">category_1_label</field>
+				<field type="Category 2: Label" editor_type="LINE">category_2_label</field>
+				<field type="Category 3: Label" editor_type="LINE">category_3_label</field>
+				<field type="Category 4: Label" editor_type="LINE">category_4_label</field>
+				<field type="Category 5: Label" editor_type="LINE">category_5_label</field>
+				<field type="Category 6: Label" editor_type="LINE">category_6_label</field>
+				<field type="Labels: All filter" editor_type="LINE">all_filter_label</field>
+				<field type="Labels: Center view" editor_type="LINE">center_view_label</field>
+				<field type="Labels: Whole city view" editor_type="LINE">whole_city_view_label</field>
+				<field type="Labels: Open route" editor_type="LINE">open_route_label</field>
+				<field type="Labels: Distance note" editor_type="AREA">distance_note</field>
+				<field type="Accessibility: Map label" editor_type="LINE">map_accessible_label</field>
+				<field type="Accessibility: Filter group label" editor_type="LINE">filter_group_label</field>
+				<field type="Accessibility: View group label" editor_type="LINE">view_group_label</field>
+				<field type="Accessibility: Results message" editor_type="LINE">results_updated_text</field>
+				<field type="Accessibility: Loading message" editor_type="LINE">map_loading_text</field>
+				<field type="Accessibility: Unavailable message" editor_type="AREA">map_unavailable_text</field>
+				<field type="Accessibility: JavaScript message" editor_type="AREA">javascript_unavailable</field>
+				<field type="Accessibility: Skip map link" editor_type="LINE">skip_map_label</field>
+				<field type="Privacy: Title" editor_type="LINE">privacy_title</field>
+				<field type="Privacy: Description" editor_type="AREA">privacy_description</field>
+				<field type="Privacy: Load map button" editor_type="LINE">load_map_button</field>
+				<field type="Privacy: Policy link label" editor_type="LINE">privacy_policy_link_label</field>
+				<field type="Map: Report issue label" editor_type="LINE">report_map_issue_label</field>
+			</fields>
+			<fields-in-item items_of="categories">
+				<field type="Category: Label" editor_type="LINE">category_label</field>
+			</fields-in-item>
+			<fields-in-item items_of="locations">
+				<field type="Location: Name" editor_type="LINE">location_name</field>
+				<field type="Location: Description" editor_type="AREA">location_description</field>
+				<field type="Location: Primary distance" editor_type="LINE">location_primary_distance</field>
+				<field type="Location: Secondary distance" editor_type="LINE">location_secondary_distance</field>
+				<field type="Location: Accessible label" editor_type="LINE">location_accessible_label</field>
+			</fields-in-item>
+		</widget>
+	</elementor-widgets>
+</wpml-config>

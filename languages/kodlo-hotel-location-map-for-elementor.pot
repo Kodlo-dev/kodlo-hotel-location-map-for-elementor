@@ -1,0 +1,774 @@
+msgid ""
+msgstr "Project-Id-Version: Kodlo Hotel Location Map for Elementor 1.0.11\nPOT-Creation-Date: 2026-09-09 00:00+0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Domain: kodlo-hotel-location-map-for-elementor\n"
+
+msgid "12 min walk"
+msgstr ""
+
+msgid "5 min walk"
+msgstr ""
+
+msgid "8 min walk"
+msgstr ""
+
+msgid "A museum with exhibitions about the city."
+msgstr ""
+
+msgid "API keys for the map services used by the Kodlo Hotel Location Map widget. Keys are added to map tile requests and are therefore visible in the browser."
+msgstr ""
+
+msgid "Accent"
+msgstr ""
+
+msgid "Accent tint"
+msgstr ""
+
+msgid "Accessible label override"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Active item background"
+msgstr ""
+
+msgid "Active underline"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "After interaction"
+msgstr ""
+
+msgid "Alignment"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "All filter label"
+msgstr ""
+
+msgid "Always"
+msgstr ""
+
+msgid "An open green space with walking paths."
+msgstr ""
+
+msgid "Attribution HTML"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Available placeholders: {hotel_lat}, {hotel_lng}, {poi_lat}, {poi_lng}, {travel_mode}."
+msgstr ""
+
+msgid "Background color"
+msgstr ""
+
+msgid "Base map"
+msgstr ""
+
+msgid "Behaviour"
+msgstr ""
+
+msgid "Border color"
+msgstr ""
+
+msgid "Border radius"
+msgstr ""
+
+msgid "Border style"
+msgstr ""
+
+msgid "Border width"
+msgstr ""
+
+msgid "Bottom"
+msgstr ""
+
+msgid "Bottom left"
+msgstr ""
+
+msgid "Bottom right"
+msgstr ""
+
+msgid "Breakout direction"
+msgstr ""
+
+msgid "Button spacing"
+msgstr ""
+
+msgid "CARTO Basemaps API key"
+msgstr ""
+
+msgid "CARTO Light"
+msgstr ""
+
+msgid "Categories"
+msgstr ""
+
+msgid "Category ID"
+msgstr ""
+
+msgid "Category buttons"
+msgstr ""
+
+msgid "Category items"
+msgstr ""
+
+msgid "Category label"
+msgstr ""
+
+msgid "Center"
+msgstr ""
+
+msgid "Center view label"
+msgstr ""
+
+msgid "Center view max zoom"
+msgstr ""
+
+msgid "Central Gardens"
+msgstr ""
+
+msgid "Central Station"
+msgstr ""
+
+msgid "Choose one side or two adjacent sides. The parent Elementor container must allow visible overflow."
+msgstr ""
+
+msgid "Circle"
+msgstr ""
+
+msgid "City Museum"
+msgstr ""
+
+msgid "Colors"
+msgstr ""
+
+msgid "Connections to local and regional transport."
+msgstr ""
+
+msgid "Contain"
+msgstr ""
+
+msgid "Content padding"
+msgstr ""
+
+msgid "Cover"
+msgstr ""
+
+msgid "Culture"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Custom marker text"
+msgstr ""
+
+msgid "Custom route URL"
+msgstr ""
+
+msgid "Custom route URL template"
+msgstr ""
+
+msgid "Custom tile provider"
+msgstr ""
+
+msgid "Dark/contrast accent"
+msgstr ""
+
+msgid "Dashed"
+msgstr ""
+
+msgid "Default category ID"
+msgstr ""
+
+msgid "Default view"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Diamond"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Distance note"
+msgstr ""
+
+msgid "Distances from {hotel} are approximate."
+msgstr ""
+
+msgid "Dotted"
+msgstr ""
+
+msgid "Double"
+msgstr ""
+
+msgid "Enable reduced-motion handling"
+msgstr ""
+
+msgid "Enter an ID from the Categories section."
+msgstr ""
+
+msgid "Example Hotel"
+msgstr ""
+
+msgid "Export JSON"
+msgstr ""
+
+msgid "Export the current widget content and styles, including unsaved changes. Import replaces the settings included in the file."
+msgstr ""
+
+msgid "Fill color"
+msgstr ""
+
+msgid "Filter group accessible label"
+msgstr ""
+
+msgid "Filter locations"
+msgstr ""
+
+msgid "Fit bounds padding"
+msgstr ""
+
+msgid "Focus color"
+msgstr ""
+
+msgid "Food and drink"
+msgstr ""
+
+msgid "Full hotel name"
+msgstr ""
+
+msgid "Gap"
+msgstr ""
+
+msgid "Google Maps"
+msgstr ""
+
+msgid "Hairline/border"
+msgstr ""
+
+msgid "Header padding"
+msgstr ""
+
+msgid "Heading HTML tag"
+msgstr ""
+
+msgid "Hide"
+msgstr ""
+
+msgid "Horizontal breakout amount"
+msgstr ""
+
+msgid "Hotel"
+msgstr ""
+
+msgid "Hotel header alignment"
+msgstr ""
+
+msgid "Hotel heading"
+msgstr ""
+
+msgid "Hotel marker"
+msgstr ""
+
+msgid "Hover"
+msgstr ""
+
+msgid "Icon button size"
+msgstr ""
+
+msgid "Icon size"
+msgstr ""
+
+msgid "Image fit"
+msgstr ""
+
+msgid "Image position"
+msgstr ""
+
+msgid "Images, dynamic content and global styles remain references to the source site. Check them when importing on another site."
+msgstr ""
+
+msgid "Import / Export"
+msgstr ""
+
+msgid "Import JSON"
+msgstr ""
+
+msgid "Include in center view"
+msgstr ""
+
+msgid "Interactive map"
+msgstr ""
+
+msgid "Invalid or incompatible settings file. Use a JSON export from this widget and matching Elementor controls."
+msgstr ""
+
+msgid "JavaScript unavailable text"
+msgstr ""
+
+msgid "Keep side by side"
+msgstr ""
+
+msgid "Keyboard navigation"
+msgstr ""
+
+msgid "Kodlo"
+msgstr ""
+
+msgid "Kodlo Hotel Location Map"
+msgstr ""
+
+msgid "Kodlo Hotel Location Map for Elementor requires the free Elementor plugin to be installed and active."
+msgstr ""
+
+msgid "Kodlo Hotel Location Map: map services"
+msgstr ""
+
+msgid "Label background color"
+msgstr ""
+
+msgid "Label text color"
+msgstr ""
+
+msgid "Labels and messages"
+msgstr ""
+
+msgid "Latitude"
+msgstr ""
+
+msgid "Layout"
+msgstr ""
+
+msgid "Lazy initialization"
+msgstr ""
+
+msgid "Left"
+msgstr ""
+
+msgid "Link color"
+msgstr ""
+
+msgid "Link hover color"
+msgstr ""
+
+msgid "Link typography"
+msgstr ""
+
+msgid "Load map"
+msgstr ""
+
+msgid "Load map button"
+msgstr ""
+
+msgid "Loading map…"
+msgstr ""
+
+msgid "Loading the map connects to the map provider. The provider may receive your IP address and the address of this page."
+msgstr ""
+
+msgid "Location item padding"
+msgstr ""
+
+msgid "Location number color"
+msgstr ""
+
+msgid "Locations"
+msgstr ""
+
+msgid "Longitude"
+msgstr ""
+
+msgid "Map accessible label"
+msgstr ""
+
+msgid "Map breakout"
+msgstr ""
+
+msgid "Map dragging"
+msgstr ""
+
+msgid "Map height"
+msgstr ""
+
+msgid "Map loading text"
+msgstr ""
+
+msgid "Map of the hotel and nearby places"
+msgstr ""
+
+msgid "Map placeholder image"
+msgstr ""
+
+msgid "Map popup"
+msgstr ""
+
+msgid "Map provider"
+msgstr ""
+
+msgid "Map top right with icons"
+msgstr ""
+
+msgid "Map unavailable text"
+msgstr ""
+
+msgid "Map view"
+msgstr ""
+
+msgid "Map/list ratio"
+msgstr ""
+
+msgid "Marker label"
+msgstr ""
+
+msgid "Marker size"
+msgstr ""
+
+msgid "Marker text color"
+msgstr ""
+
+msgid "Maximum zoom"
+msgstr ""
+
+msgid "Meta color"
+msgstr ""
+
+msgid "Meta typography"
+msgstr ""
+
+msgid "Minimum height"
+msgstr ""
+
+msgid "Minimum width"
+msgstr ""
+
+msgid "Minimum zoom"
+msgstr ""
+
+msgid "Mobile breakpoint behavior"
+msgstr ""
+
+msgid "Mobile list height"
+msgstr ""
+
+msgid "Muted text"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Open route"
+msgstr ""
+
+msgid "Open route label"
+msgstr ""
+
+msgid "OpenStreetMap"
+msgstr ""
+
+msgid "OpenStreetMap Standard"
+msgstr ""
+
+msgid "Outer background"
+msgstr ""
+
+msgid "Overlay opacity"
+msgstr ""
+
+msgid "POI description"
+msgstr ""
+
+msgid "POI meta"
+msgstr ""
+
+msgid "POI title"
+msgstr ""
+
+msgid "Padding"
+msgstr ""
+
+msgid "Parks"
+msgstr ""
+
+msgid "Placeholder blur"
+msgstr ""
+
+msgid "Points of interest"
+msgstr ""
+
+msgid "Primary distance/time"
+msgstr ""
+
+msgid "Privacy"
+msgstr ""
+
+msgid "Privacy description"
+msgstr ""
+
+msgid "Privacy mode"
+msgstr ""
+
+msgid "Privacy placeholder"
+msgstr ""
+
+msgid "Privacy placeholder background"
+msgstr ""
+
+msgid "Privacy policy"
+msgstr ""
+
+msgid "Privacy policy URL"
+msgstr ""
+
+msgid "Privacy policy link label"
+msgstr ""
+
+msgid "Privacy title"
+msgstr ""
+
+msgid "Remember choice for browser session"
+msgstr ""
+
+msgid "Report a map issue"
+msgstr ""
+
+msgid "Report a map issue URL"
+msgstr ""
+
+msgid "Report a map issue label"
+msgstr ""
+
+msgid "Results updated live-region text"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "Rounded square"
+msgstr ""
+
+msgid "Route provider"
+msgstr ""
+
+msgid "Scroll wheel zoom"
+msgstr ""
+
+msgid "Scrollbar radius"
+msgstr ""
+
+msgid "Scrollbar size"
+msgstr ""
+
+msgid "Secondary distance/time"
+msgstr ""
+
+msgid "Secondary text"
+msgstr ""
+
+msgid "Settings exported."
+msgstr ""
+
+msgid "Settings file (.json, up to 2 MB)"
+msgstr ""
+
+msgid "Settings imported. Use Update or Publish to save. You can undo this in Elementor History."
+msgstr ""
+
+msgid "Shape"
+msgstr ""
+
+msgid "Short hotel name"
+msgstr ""
+
+msgid "Show"
+msgstr ""
+
+msgid "Show address"
+msgstr ""
+
+msgid "Show descriptions"
+msgstr ""
+
+msgid "Show hotel header"
+msgstr ""
+
+msgid "Show note"
+msgstr ""
+
+msgid "Show route link"
+msgstr ""
+
+msgid "Show route links in map popups"
+msgstr ""
+
+msgid "Show view controls"
+msgstr ""
+
+msgid "Sidebar scrollbar"
+msgstr ""
+
+msgid "Sidebar width"
+msgstr ""
+
+msgid "Skip map link label"
+msgstr ""
+
+msgid "Skip to the list of locations"
+msgstr ""
+
+msgid "Solid"
+msgstr ""
+
+msgid "Square"
+msgstr ""
+
+msgid "Stack map and list"
+msgstr ""
+
+msgid "Surface background"
+msgstr ""
+
+msgid "Text"
+msgstr ""
+
+msgid "Text color"
+msgstr ""
+
+msgid "Text decoration"
+msgstr ""
+
+msgid "The CARTO API key is managed in %1$sElementor → Settings → Integrations%2$s."
+msgstr ""
+
+msgid "The interactive map needs JavaScript. All locations are listed below."
+msgstr ""
+
+msgid "The map is unavailable. You can still use the list of locations."
+msgstr ""
+
+msgid "The operation could not be completed. Check the widget settings before trying again."
+msgstr ""
+
+msgid "The settings file exceeds the 2 MB limit."
+msgstr ""
+
+msgid "Thumb color"
+msgstr ""
+
+msgid "Thumb hover color"
+msgstr ""
+
+msgid "Thumb spacing"
+msgstr ""
+
+msgid "Tile URL"
+msgstr ""
+
+msgid "Tile brightness"
+msgstr ""
+
+msgid "Tile grayscale"
+msgstr ""
+
+msgid "Tile saturation"
+msgstr ""
+
+msgid "Title color"
+msgstr ""
+
+msgid "Title typography"
+msgstr ""
+
+msgid "Toolbar padding"
+msgstr ""
+
+msgid "Toolbar with labels"
+msgstr ""
+
+msgid "Top"
+msgstr ""
+
+msgid "Top left"
+msgstr ""
+
+msgid "Top right"
+msgstr ""
+
+msgid "Track color"
+msgstr ""
+
+msgid "Transit"
+msgstr ""
+
+msgid "Transport"
+msgstr ""
+
+msgid "Travel mode"
+msgstr ""
+
+msgid "Typography"
+msgstr ""
+
+msgid "Underline"
+msgstr ""
+
+msgid "Use a locally hosted image to avoid third-party requests before consent."
+msgstr ""
+
+msgid "Use the same ID in each matching location."
+msgstr ""
+
+msgid "Use “all” or an ID from the Categories section."
+msgstr ""
+
+msgid "Used for the CARTO Light base map and for custom tile URLs on basemaps.cartocdn.com. Without a key, CARTO shows an \"API key required\" watermark on raster tiles. %1$sRequest an API key%2$s."
+msgstr ""
+
+msgid "Vertical breakout amount"
+msgstr ""
+
+msgid "View buttons"
+msgstr ""
+
+msgid "View controls position"
+msgstr ""
+
+msgid "View group accessible label"
+msgstr ""
+
+msgid "Walking"
+msgstr ""
+
+msgid "Whole city"
+msgstr ""
+
+msgid "Whole city max zoom"
+msgstr ""
+
+msgid "Whole city view label"
+msgstr ""
+
+msgid "Widget height"
+msgstr ""
+
+msgid "Zoom control"
+msgstr ""
+
+msgid "{count} locations shown."
+msgstr ""
+
