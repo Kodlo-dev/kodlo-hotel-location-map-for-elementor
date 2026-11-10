@@ -99,7 +99,7 @@ Open **Content > Import / Export** in Elementor. Export current settings as JSON
 
 = 1.0.2 =
 * Prevented theme button styles from overriding map controls and location rows.
-* Fixed sidebar text wrapping and aligned the default layout more closely with the supplied HTML prototype.
+* Fixed sidebar text wrapping and adjusted the default layout.
 
 = 1.0.1 =
 * Fixed a false missing-Elementor notice caused by checking Widget_Base before Elementor initializes its widget manager.
