@@ -19,9 +19,11 @@ WordPress 6.4 or later, PHP 8.0 or later, and active Elementor. The widget works
 
 ## Installation
 
-1. Download the plugin from GitHub, upload the `kodlo-hotel-location-map-for-elementor` directory into `wp-content/plugins/`, and activate it.
-2. Add **Kodlo Hotel Location Map** from the **Kodlo** category in Elementor. Replace the example hotel, coordinates, and locations with your property's information.
-3. Choose the tile and route providers, then review the placeholder, attribution, privacy copy, and layouts at different widths.
+1. On the repository page, select **Code → Download ZIP** and extract the archive.
+2. Rename the extracted folder to `kodlo-hotel-location-map-for-elementor`. Upload that folder to `wp-content/plugins/` so `kodlo-hotel-location-map-for-elementor.php` sits directly inside it.
+3. In WordPress, go to **Plugins → Installed Plugins** and activate **Kodlo Hotel Location Map for Elementor**.
+4. Add **Kodlo Hotel Location Map** from the **Kodlo** category in Elementor. Replace the example hotel, coordinates, and locations with your property's information.
+5. Choose the tile and route providers, then review the placeholder, attribution, privacy copy, and layouts at different widths.
 
 When upgrading from the earlier **Hotel Location Map for Elementor** package, deactivate the earlier package before activating this one. The existing Elementor widget identifier and CARTO setting carry over.
 
