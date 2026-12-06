@@ -1,5 +1,6 @@
 === Kodlo Hotel Location Map for Elementor ===
 Contributors: kodlo
+Donate link: https://github.com/Kodlo-dev/kodlo-hotel-location-map-for-elementor#donations
 Tags: elementor, hotel, map, leaflet, openstreetmap
 Requires at least: 6.4
 Requires PHP: 8.0
@@ -24,6 +25,16 @@ Create a guide to your hotel's surroundings. Add a hotel marker and points of in
 * Optional route links to Google Maps, OpenStreetMap, or a custom destination.
 * Local JSON import and export with Elementor History support.
 * German translations and WPML configuration for editable Elementor text fields and repeaters.
+
+= Donations =
+
+Use the address for the asset and network listed below.
+
+* **USDT (TRC20)** `TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H`
+* **USDC (Solana)** `H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV`
+* **BTC (Bitcoin)** `14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm`
+* **ZEC (Zcash)** `t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L`
+* **ETH (Ethereum)** `0xaa7d6941200262354ea3eb286f8252f646f8e3af`
 
 == Installation ==
 
